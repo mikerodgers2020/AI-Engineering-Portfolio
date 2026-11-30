@@ -1,63 +1,99 @@
-
-# Mike Rodgers MikeRodgers2013@iCloud.com 
+# Mike Rodgers — AI Engineering
 
 ### AI Evaluation | Prompt Engineering | QA & Software Engineering
 
-- Returning Software Developer and QA Analyst.
-- Actively building practical AI skills in AI Concepts, Prompt Engineering and AI Tool Evaluation.
+Experienced software and QA professional with 30+ years of experience in software engineering, QA/testing, web development, database development, enterprise systems and computer science instruction.
 
-With 30+ years of experience in software engineering, QA/testing, Web development, Database development, computer science instruction, enterprise systems and secure DOD systems, I bring a QA-engineering mindset and deep technical judgement to evaluating AI LLM outputs, Prompts, AI tools and RLHF model feedback.
+I am transitioning into AI-focused work, bringing a QA-engineering mindset, software engineering discipline and technical judgment to evaluating LLM responses, prompts and AI tools. My current focus is AI evaluation, data annotation, prompt engineering, AI multimedia. My future focus will be AI-assisted software development.
 
 ## About This Repository
 
-This repository documents my transition into AI-focused work and serves as
-a public portfolio of my AI learning journey, experiments, and practical evaluation work.
+This repository documents my independent AI research, technical learning, hands-on experiments and practical portfolio development.
 
-It includes:
+Drawing on my background as a computer science instructor, I have developed a structured AI learning curriculum that combines research from multiple sources with practical exercises, evaluation and continuous improvement.
 
-- Fundamental AI “Curriculum Development” roadmap using an Instructor mindset 
-- Synthesis of multiple AI concepts from multiple sources
+My approach combines:
+
 - AI concepts and foundational knowledge
-- Prompt Engineering
-- LLM / AI output evaluation
-- AI Tool Evaluation
-- Prompt experiments and evaluation rubrics
-- Practical portfolio projects and observations
+- Prompt engineering, reusable templates and design patterns
+- Requirements-based testing and structured LLM response evaluation
+- Human evaluation, rubrics and scorecards
+- Comparative AI tool evaluation
+- Practical experiments, documentation and portfolio projects
 
-My approach combines ** software engineering discipline, QA methodology,
-structured evaluation, and current AI skills **.
-
-## Background
+## Professional Background
 
 - 30+ years in software engineering and QA test engineering
-  - Visual Studio, .NET, C# / Unix, SQL Server, SharePoint
-  - Legacy COBOL, IBM Assembler and others 
 - M.S. Computer Science - Software Engineering
-- B.S. Mathematics, Minor in Philosophy & Logic
-- Former Computer Science instructor (The University of Southern Miss)
-- Prior U.S. DOD Top Secret / SCI secure systems experience (SW and QA)
-  - Prior Lifestyle and CI Polygraphs 
-- Current focus: AI evaluation, prompt engineering, and AI tools
+- B.S. Mathematics - Minor in Philosophy and Logic
+- Former Computer Science instructor at The University of Southern Mississippi
+- Enterprise and government secure systems experience in software development and QA
+- Technical background: Visual Studio, .NET, C#, Unix, SQL Server, SharePoint
+- Legacy background: Includes COBOL and IBM Assembler and others
 
-## Portfolio
+## Knowledge and Research
 
-My Portfolio development is actively in progress and will include:
+The research and learning materials are organized into three primary knowledge areas:
 
-- Study Notes and summaries of AI topics, personal research and classes
-- Prompt Engineering Library
-  - In Progress collection of notes and Prompt Templates
-  - Focus on QA-style evaluation framework  
-- AI Tool Evaluation
-  - Rubrics and Scorecards
-- Portfolio Projects using practical AI 
-  - Prompt Engineering
-  - AI Automation
+- [AI Concepts and Fundamentals](./01-AI-Concepts/) — LLM fundamentals, independent research and class notes
+- [Prompt Engineering](./02-Prompt-Engineering/) — fundamentals, design patterns, prompt templates, prompt instances and class notes
+- [AI Tools and Evaluation](./03-AI-Tools-and-Evaluation/) — tool comparisons, traditional QA to AI evaluation mapping, rubrics and scoring methodologies
 
-I am also actively studying AI Multi-Media Tools as a “creative + technical partner”.
+## Hands-On Labs
+
+[Practical AI Labs](./04-Hands-On-Labs/)
+
+Completed and ongoing exercises cover:
+
+- Zero-shot and few-shot prompting
+- Structured JSON output and validation
+- System instructions, negative constraints and policy grounding
+- Multi-step calculations, business rules and boundary value analysis
+- Hallucination detection and evidence-based response evaluation
+- Data annotation and human evaluation practice
+- Multimodal AI experimentation
+
+Lab documentation distinguishes actual observations from illustrative examples and identifies limitations, defects and lessons learned.
+
+## AI Quality Assurance Methodology
+
+I apply traditional software QA principles to evaluating AI systems:
+
+- Requirements, test cases and acceptance criteria
+- Prompt templates, test instances and expected-versus-actual results
+- Evaluation rubrics, weighted scoring and critical failure criteria
+- Defect identification, discrepancy reporting and evidence-based judgments
+- Prompt iteration, model comparison and regression testing
+- Accuracy, grounding, instruction following, usefulness, safety and reliability
+
+## Portfolio Projects
+
+[Portfolio Projects](./05-Portfolio-Projects/)
+
+### Project 01 — Customer Support AI Evaluation
+
+Status: In Development.
+
+A practical project to evaluate LLM responses against fictional company policies, documented business requirements and structured evaluation criteria.
+
+Planned deliverables include prompt templates and instances, test suites, evaluation rubrics, model responses, comparative findings and recommendations. Completed learning exercises support the project; the full comparative evaluation remains in development.
+
+Future project areas include prompt optimization, AI-assisted software development and AI automation.
+
+I am also exploring multimodal AI tools as creative and technical partners, with an emphasis on prompt adherence and output quality.
+
+## AI Tools and Technologies
+
+Current active tools: ChatGPT, Notion AI, GitHub and Google AI Studio. 
+
+Additional exploration includes MS Copilot, Claude, Perplexity, Google Gemini and multimodal AI tools. Future technical development includes VS Code, Python, API integration and automation tools such as Zapier and n8n.
 
 ## Current Learning Path
 
-- AI Foundations → Prompt Engineering → AI Tool / LLM Evaluation → Practical Experiments and Rubrics → Portfolio Projects
-- Current Active Tools: ChatGPT, Notion AI, GitHub, Google AI Studio
-- Repeat with Advanced AI Topics: VS Code, Python, Automation (Zapier, N8N) 
+AI Foundations → Prompt Engineering → AI Tool and LLM Evaluation → Practical Experiments and Rubrics → Portfolio Projects → Advanced AI Topics
 
+[Lessons Learned](./06-Lessons-Learned/)
+
+This repository is actively maintained as I continue developing practical AI skills and applying established engineering and QA practices to emerging AI technologies.
+
+**Portfolio Version 1.0 - December 2026**
