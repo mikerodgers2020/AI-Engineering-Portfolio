@@ -1,4 +1,4 @@
-# Mike Rodgers — AI Engineering
+# Mike Rodgers - AI Engineering
 
 ### AI Evaluation | Prompt Engineering | QA & Software Engineering
 
