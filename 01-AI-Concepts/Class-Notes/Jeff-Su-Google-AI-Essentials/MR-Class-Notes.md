@@ -116,4 +116,4 @@ The class notes remain together in AI Concepts to preserve the educational conte
 
 ## Learning artifacts
 
-See [Artifacts](Artifacts/README.md) for the supporting class-note image inventory. Image review and upload are pending.
+Both supporting class-note images were uploaded by MR and are accessible in [Artifacts](Artifacts/README.md). Matching file sizes and Git content hashes were verified across both repositories on December 6, 2026. Image contents have not been independently visually reviewed by ChatGPT.
