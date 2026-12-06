@@ -80,10 +80,10 @@ Why this matters:
 ## Educational Source
 
 - Google — introductory LLM educational material, as identified in MR's original class notes. Exact course title, edition and URL remain to be confirmed during portfolio-wide review.
-- MR personal class notes and supporting learning artifact (see Screenshots subpage).
+- MR personal class notes and supporting learning artifact (see [Artifacts](Artifacts/README.md)).
 
 Overlap with other foundational class notes is intentional and reflects reinforcement across multiple learning sources.
 
 ## Learning artifact
 
-See [Artifacts](Artifacts/README.md) for the supporting class-note image inventory. Image review and upload are pending.
+The supporting class-note image was uploaded by MR and is accessible in [Artifacts](Artifacts/README.md). Matching file sizes and Git content hashes were verified across both repositories on December 6, 2026. Image contents have not been independently visually reviewed by ChatGPT.
