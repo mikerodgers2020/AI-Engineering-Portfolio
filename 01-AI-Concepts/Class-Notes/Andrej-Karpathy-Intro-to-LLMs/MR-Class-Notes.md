@@ -101,10 +101,10 @@ These personal study notes capture key takeaways from my “AK” handwritten ro
 ## Educational Source
 
 - Andrej Karpathy — [Intro to Large Language Models (1-hour talk)](https://www.youtube.com/watch?v=zjkBMFhNj_g), November 2023.
-- MR original handwritten class notes (see Screenshots subpage).
+- MR original handwritten class notes (see [Artifacts](Artifacts/README.md)).
 
 The lecture reflects the state of LLM technology in November 2023; the editorial clarifications above distinguish general concepts from historical product examples.
 
 ## Learning artifacts
 
-Four original class-note images are listed in [Artifacts](Artifacts/README.md). Image upload and visual review are pending.
+Four class-note images have been uploaded by MR and are accessible in [Artifacts](Artifacts/README.md). Matching file sizes and Git content hashes were verified across both repositories on December 6, 2026. Image contents have not been independently visually reviewed by ChatGPT.
