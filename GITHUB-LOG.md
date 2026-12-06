@@ -6,8 +6,8 @@ A chronological record of repository management, publication decisions and relea
 
 ### November 30, 2026
 
-- MR completed the review of research notes (2025–2026) and stored them in Notion.
-- Reviewed the Notion Knowledge Vaults and identified seven Priority A portfolio assets for the initial V1.0 publication.
+- Mike Rodgers (MR) completed the review of research notes (2025–2026) and stored them in Notion.
+- MR with ChatGPT AI-assistance reviewed the Notion Knowledge Vaults and identified seven Priority A portfolio assets for the initial V1.0 publication.
 - Renamed existing GitHub repositories for GitHub account mikerodgers2020
   - AI-Engineering-Portfolio (Public)
   - AI-Research-Private (Private)
@@ -16,10 +16,17 @@ A chronological record of repository management, publication decisions and relea
   - Completed MR review and professional editorial QA
   - Established human review and ChatGPT assistance disclosure as part of the publication workflow.
 - Established a professional publication standard covering technical accuracy, presentation, AI assistance disclosure, privacy, limitations and human approval.
-- Established publication workflow: Notion master → MR review → **Ready to Publish** → publication QA → both GitHub repositories → content verification → Notion **Published**status.
+- Established publication workflow: Notion master → MR review → **Ready to Publish** → publication QA → both GitHub repositories → content verification → Notion **Published** status.
 - Added Publication Status (Select: Ready to Publish, Published) to the AI Lab DB, separate from the existing lab evaluation Status.
 - Established a standard technical header for published lab reports; omit internal Notion administration properties and identify unknown technical settings as not recorded.
 - Confirmed Lab 5 belongs in the Data-Annotation directory because it was a ChatGPT-based human evaluation exercise, not a Google AI Studio runtime test.
+
+### December 6, 2026
+
+- Compared Notion Personal Research and Classes organization with GitHub AI-Research-Notes and Class-Notes.
+- Removed the redundant LLM-Fundamentals directory from both repositories after confirming it contained only a placeholder README.
+- Created matching Artifacts directories and approved README files; MR uploaded two original handwritten research photographs.
+- Audited both repository trees and reconciled missing publication log entries.
 
 ## Publish History
 
@@ -44,3 +51,16 @@ A chronological record of repository management, publication decisions and relea
 ### December 1, 2026 — Publication log
 
 - **GitHub Log v1.0** — Established a root-level publication and repository activity log for both repositories. Future editions will be maintained from the Notion master.
+
+- **Lab 1 — JSON Extraction v1.0** — Priority A asset 3 of 7. Structured-output and few-shot extraction; distinguishes valid JSON from correct business values. [View Lab 1](./04-Hands-On-Labs/Google-AI-Studio/Lab-01-JSON-Extraction.md)
+- **Lab 2 — System Instructions and Negative Constraints v1.0** — Priority A asset 4 of 7. Policy response testing, negative constraints and discrepancy reporting. [View Lab 2](./04-Hands-On-Labs/Google-AI-Studio/Lab-02-System-Instructions-and-Negative-Constraints.md)
+- **Lab 3 — Multi-Step Reasoning and Calculations v1.0** — Priority A asset 5 of 7. Discount, tax, shipping threshold and boundary-value testing. [View Lab 3](./04-Hands-On-Labs/Google-AI-Studio/Lab-03-Reasoning-and-Calculations.md)
+- **Traditional QA to AI Evaluation Mapping v1.0** — Priority A asset 6 of 7. Applies traditional software QA terminology, test workflows and discrepancy reporting to AI evaluation. [View QA Mapping](./03-AI-Tools-and-Evaluation/QA-to-AI-Eval-Mapping/Traditional-QA-to-AI-Evaluation-Mapping.md)
+
+### December 6, 2026 — AI Concepts publication and housekeeping
+
+- **MR AI Concepts and History v1.0** — MR reviewed and approved technical editorial changes and AI Assistance Disclosure. Original research and teaching analogies retained; unsupported numerical claims qualified or removed. [View research document](./01-AI-Concepts/AI-Research-Notes/MR-AI-Concepts-and-History.md)
+- **Original MR research artifacts** — Two representative handwritten research photographs, reviewed and uploaded by MR, with matching Git hashes and sizes verified across both repositories. [Artifact README](./01-AI-Concepts/AI-Research-Notes/Artifacts/README.md) · [IMG_1967.jpg](./01-AI-Concepts/AI-Research-Notes/Artifacts/IMG_1967.jpg) · [IMG_1968.jpg](./01-AI-Concepts/AI-Research-Notes/Artifacts/IMG_1968.jpg)
+- **GitHub Log reconciliation** — Added missing December 1 and December 6 publication records after comparing actual repository files. Preserved MR's wording from the private log and used repository-relative links.
+
+**Publication audit:** All listed portfolio assets are present in both repositories. The MR AI Prompt Template Library remains the outstanding Priority A asset; AI Concepts class notes are planned for subsequent review and publication. Notion final publication-status and log synchronization remain to be confirmed.
