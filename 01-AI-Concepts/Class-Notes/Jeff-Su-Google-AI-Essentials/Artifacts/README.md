@@ -4,7 +4,7 @@ Representative learning artifacts associated with MR's Jeff Su Google AI Essenti
 
 ## Inventory
 
-- IMG_1975.jpg
-- IMG_1976.jpg
+- [IMG_1975.jpg](IMG_1975.jpg)
+- [IMG_1976.jpg](IMG_1976.jpg)
 
-**Publication status:** Image visual review and upload pending. Image contents and ownership have not been independently verified by ChatGPT.
+**Publication status:** Both images uploaded by MR to both repositories; matching file sizes and Git content hashes verified December 6, 2026. Image contents and ownership have not been independently visually verified by ChatGPT.
