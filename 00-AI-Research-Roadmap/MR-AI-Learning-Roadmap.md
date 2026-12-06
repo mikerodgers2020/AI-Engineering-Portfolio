@@ -47,3 +47,5 @@ The Roadmap's companion [Artifacts inventory](Artifacts/README.md) contains repr
 - A summary of more than 100 pages of personal research notes developed from late 2025 through 2026 (my own estimate).
 - Synthesis of my research notes into a personal Notion workspace with organized pages and databases.
 - Home office photographs documenting my learning environment.
+
+All eight selected images were uploaded by MR to both repositories on December 6, 2026. See the [linked artifact inventory](Artifacts/README.md). Matching file sizes and Git content hashes were verified; image contents were not independently visually reviewed by ChatGPT.
