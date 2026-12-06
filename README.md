@@ -33,6 +33,8 @@ My approach combines:
 
 ## Knowledge and Research
 
+[AI Research Roadmap and Methodology](./00-AI-Research-Roadmap/) — personal learning journey, research artifacts and knowledge management approach.
+
 The research and learning materials are organized into three primary knowledge areas:
 
 - [AI Concepts and Fundamentals](./01-AI-Concepts/) — LLM fundamentals, independent research and class notes
