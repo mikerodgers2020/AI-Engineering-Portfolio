@@ -225,4 +225,4 @@ Editorial changes and AI Assistance Disclosure approved by MR on December 6, 202
 
 ## Learning artifacts
 
-Two author-reviewed screenshots (IMG_1967.jpg and IMG_1968.jpg) are retained in the Notion source. Image transfer to the repository is pending.
+Two author-reviewed photographs of original handwritten research are published in [Artifacts](Artifacts/README.md): [IMG_1967.jpg](Artifacts/IMG_1967.jpg) and [IMG_1968.jpg](Artifacts/IMG_1968.jpg). These representative learning artifacts retain preliminary observations; refer to the revised research document for refined terminology. Both images were uploaded and matching Git content hashes verified across the two repositories.
