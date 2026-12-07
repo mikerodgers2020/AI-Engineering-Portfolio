@@ -79,6 +79,6 @@ A chronological record of repository management, publication decisions and relea
 
 ### December 7, 2026 — Portfolio disclosure refinement
 
-- MR revised the Roadmap disclosure to distinguish general AI assistance from collaborative Knowledge Vault design and ChatGPT-authored schema guides. Minor editorial refinements approved; the new personal automation and productivity paragraph remains under review.
-- Added MR-approved portfolio-wide AI Assistance Disclosure to both root README files and the Notion master, linking to the [detailed Roadmap disclosure](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md). The revised Roadmap disclosure awaits final review before republication.
+- MR revised the Roadmap disclosure to distinguish general AI assistance from collaborative Knowledge Vault design and ChatGPT-authored schema guides. MR approved the final editorial refinements and both personal automation/productivity paragraphs. The revised Roadmap was published to both repositories on December 7, 2026; matching content hashes verified. Personal time-saving observations are distinguished from formal productivity benchmarks.
+- Added MR-approved portfolio-wide AI Assistance Disclosure to both root README files and the Notion master, linking to the [detailed Roadmap disclosure](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md). The revised Roadmap disclosure has been approved and republished.
 - ChatGPT assisted with repository content-hash verification, publication checks and retrospective calculation checks. MR retains responsibility for his human evaluations, technical oversight and publication approval. These checks do not constitute independent certification.
