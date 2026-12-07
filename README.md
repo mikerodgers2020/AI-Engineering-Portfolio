@@ -6,6 +6,14 @@ Experienced software and QA professional with 30+ years of experience in softwar
 
 I am transitioning into AI-focused work, bringing a QA-engineering mindset, software engineering discipline and technical judgment to evaluating LLM responses, prompts and AI tools. My current focus is AI evaluation, data annotation, prompt engineering, AI multimedia. My future focus will be AI-assisted software development.
 
+## AI Assistance Disclosure
+
+This portfolio is founded on my original research, professional software engineering and QA experience, personal learning objectives and practical AI experiments. ChatGPT has provided substantial assistance with research synthesis, documentation, experiments and project development.
+
+I retain responsibility for technical oversight, editorial review and final publication approval.
+
+See my [AI Learning Roadmap and Research Methodology](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md) for the detailed disclosure.
+
 ## About This Repository
 
 This repository documents my independent AI research, technical learning, hands-on experiments and practical portfolio development.
