@@ -1,6 +1,6 @@
 # GitHub Log
 
-A chronological record of repository management, publication decisions and released portfolio documents. Maintained in Notion and synchronized with both GitHub repositories.
+A chronological record of repository management, publication decisions and released portfolio documents. Maintained in Notion and synchronized with both GitHub repositories (public and private). Demonstrates configuration management, traceability and disciplined documentation.
 
 ## General Tasks
 
@@ -76,3 +76,9 @@ A chronological record of repository management, publication decisions and relea
 - **MR AI Learning Roadmap and Research Methodology v1.0** — MR approved publication and reviewed the research artifacts on December 6, 2026. Published the Roadmap document and supporting README files to both repositories, with disclosure distinguishing collaborative database design from ChatGPT-derived schema documentation. MR uploaded eight research images to both repositories; the Notion Notes Library image was renamed to 7268.jpeg. Matching file sizes and Git content hashes verified; image contents were not independently visually reviewed by ChatGPT. Root README navigation updated. [Roadmap](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md) · [Artifact inventory](./00-AI-Research-Roadmap/Artifacts/README.md). Knowledge management documentation and assessment remain planned for later review.
 
 - **AI Concepts and Roadmap database housekeeping** — Reconciled all five AI Concepts Research Notes DB records against verified repository paths and set Publication Status to Published. Corrected the Personal Research screenshot publication status and synchronized publication history in the Notion master log. Tags Dictionary study statuses, definitions and priorities remain unchanged pending knowledge assessment.
+
+### December 7, 2026 — Portfolio disclosure refinement
+
+- MR revised the Roadmap disclosure to distinguish general AI assistance from collaborative Knowledge Vault design and ChatGPT-authored schema guides. Minor editorial refinements approved; the new personal automation and productivity paragraph remains under review.
+- Added MR-approved portfolio-wide AI Assistance Disclosure to both root README files and the Notion master, linking to the [detailed Roadmap disclosure](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md). The revised Roadmap disclosure awaits final review before republication.
+- ChatGPT assisted with repository content-hash verification, publication checks and retrospective calculation checks. MR retains responsibility for his human evaluations, technical oversight and publication approval. These checks do not constitute independent certification.
