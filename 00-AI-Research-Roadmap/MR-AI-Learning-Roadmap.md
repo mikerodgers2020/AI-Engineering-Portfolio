@@ -4,15 +4,26 @@
 
 **Last Reviewed / Updated:** December 2026
 
-**Published:** December 6, 2026
+**Published:** December 6, 2026  
+**Disclosure revised:** December 7, 2026
 
-## AI Assistance Disclosure
+## AI Assistance Disclosure (General)
 
-This document is based on my original personal research, learning objectives, curriculum development experience, handwritten notes and observations from late 2025 through 2026. ChatGPT assisted with editorial organization, wording, and preparation for professional publication.
+My original personal research, learning objectives, curriculum development experience, handwritten notes and observations from late 2025 through 2026 are the foundation and driving force behind my AI Engineering public portfolio. 
+
+My AI roadmap has been developed with substantial AI assistance from ChatGPT, including the synthesis of research notes and concepts, editorial organization, wording and preparation of professional documentation. ChatGPT has also collaborated with me on experiments, hands-on labs and project development, drawing on my professional background, current AI interests and future AI skill development objectives.
+
+My collaboration with ChatGPT has been an eye-opening journey, especially for a software engineer who began his career working manually with punch cards. ChatGPT has helped automate many previously manual tasks, significantly improving my workflow and productivity. Examples include GitHub publication, comprehensive document editing, file verification, database maintenance, organization of collaborative sessions and structured planning.
+
+In my experience, some tasks that would previously have required an hour or more of manual effort can now be completed with AI assistance in seconds or minutes, allowing me to focus more on research, technical evaluation, creative problem-solving and professional development. These observations reflect my personal experience rather than formal productivity benchmarks.
+
+The personal research history and learning objectives are mine. I am the “human in the loop,” responsible for technical oversight, editorial review and publication decisions. Final approval before publication remains my responsibility.
+
+Mike Rodgers (MR) 
+
+## AI Assistance Disclosure (Knowledge Vaults)
 
 The underlying Notion Knowledge Vault databases and organizational workflows were developed collaboratively by MR and ChatGPT. The two Database Schema & Reference Guides were derived and authored by ChatGPT through inspection of the implemented database schemas and views, with MR providing requirements, technical direction and review. This distinction will be preserved in the separate schema publications.
-
-The personal research history and learning objectives are mine. Final editorial and publication approval remains my responsibility.
 
 ## Purpose and professional background
 
