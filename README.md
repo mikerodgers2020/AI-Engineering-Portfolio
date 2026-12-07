@@ -14,6 +14,17 @@ I retain responsibility for technical oversight, editorial review and final publ
 
 See my [AI Learning Roadmap and Research Methodology](./00-AI-Research-Roadmap/MR-AI-Learning-Roadmap.md) for the detailed disclosure.
 
+## Featured Portfolio Work
+
+Selected published examples of my self-directed, AI-assisted research and practical evaluation work. Each document describes its scope, evidence and applicable limitations.
+
+- [MR AI Evaluation Rubric v1.0](./03-AI-Tools-and-Evaluation/Evaluation-Rubrics/MR-AI-Evaluation-Rubric-v1.0.md) — Weighted evaluation criteria, scoring anchors and critical failure detection.
+- [Traditional QA to AI Evaluation Mapping](./03-AI-Tools-and-Evaluation/QA-to-AI-Eval-Mapping/Traditional-QA-to-AI-Evaluation-Mapping.md) — Applying established QA methods to requirements-based AI response evaluation.
+- [Lab 5 — Grounding and Hallucination Testing](./04-Hands-On-Labs/Data-Annotation/Lab-05-Grounding-and-Hallucination-Testing.md) — Evidence-based policy evaluation; 11/11 correct human evaluation judgments in a self-directed exercise, not model accuracy.
+- [Lab 3 — Reasoning and Calculations](./04-Hands-On-Labs/Google-AI-Studio/Lab-03-Reasoning-and-Calculations.md) — Business rules, mathematical accuracy and boundary value analysis.
+- [Lab 2 — System Instructions and Negative Constraints](./04-Hands-On-Labs/Google-AI-Studio/Lab-02-System-Instructions-and-Negative-Constraints.md) — Policy compliance, prompt iteration and discrepancy reporting.
+- [Lab 1 — Structured JSON Extraction](./04-Hands-On-Labs/Google-AI-Studio/Lab-01-JSON-Extraction.md) — Few-shot prompting, structured output and field-level validation.
+
 ## About This Repository
 
 This repository documents my independent AI research, technical learning, hands-on experiments and practical portfolio development.
