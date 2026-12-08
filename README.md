@@ -18,6 +18,7 @@ See my [AI Learning Roadmap and Research Methodology](./00-AI-Research-Roadmap/M
 
 Selected published examples of my self-directed, AI-assisted research and practical evaluation work. Each document describes its scope, evidence and applicable limitations.
 
+- [MR AI Prompt Template Library v1.0](./02-Prompt-Engineering/Prompt-Templates/MR-AI-Prompt-Template-Library-v1.0.md) — Eight reusable templates, practical input examples, QA acceptance criteria and documented validation limitations.
 - [MR AI Evaluation Rubric v1.0](./03-AI-Tools-and-Evaluation/Evaluation-Rubrics/MR-AI-Evaluation-Rubric-v1.0.md) — Weighted evaluation criteria, scoring anchors and critical failure detection.
 - [Traditional QA to AI Evaluation Mapping](./03-AI-Tools-and-Evaluation/QA-to-AI-Eval-Mapping/Traditional-QA-to-AI-Evaluation-Mapping.md) — Applying established QA methods to requirements-based AI response evaluation.
 - [Lab 5 — Grounding and Hallucination Testing](./04-Hands-On-Labs/Data-Annotation/Lab-05-Grounding-and-Hallucination-Testing.md) — Evidence-based policy evaluation; 11/11 correct human evaluation judgments in a self-directed exercise, not model accuracy.
